@@ -1,0 +1,6 @@
+Bienvenido al wiki the TechMe!
+
+Este proyecto es para reinventar la manera en la que los servicios de preventa funcionan dentro de Neoris. Buscando eficiencia, mejoras en comunicación y facilitar el manejo de preventas.
+
+
+
