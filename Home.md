@@ -17,3 +17,4 @@ Este proyecto es para reinventar la manera en la que los servicios de preventa f
 
 [Documento Prueba Tecnica](https://docs.google.com/document/d/1CwBseWu0EKBAj99sSvZS3uvjgHqZFjEPKUD0QmHXOHI/edit?usp=sharing)
 
+[Documento plan de pruebas](https://docs.google.com/document/d/1tNWpQN2k2SwrrpLRBhh5B-rasnLKIFn0/edit?usp=sharing&ouid=108208126887551129847&rtpof=true&sd=true)
